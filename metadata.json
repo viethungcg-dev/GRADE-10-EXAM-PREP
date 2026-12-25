@@ -1,0 +1,8 @@
+{
+  "name": "GRADE 10 ENTRANCE EXAM PREPARATION",
+  "description": "Ứng dụng AI luyện thi tuyển sinh vào lớp 10 môn Tiếng Anh theo chương trình GDPT 2018 và Global Success - A Gift From Leaders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
